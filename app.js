@@ -63,3 +63,7 @@ app.listen(process.env.PORT|| 3000);//takes random port from hiroku
 
 //c888e28a64
 //7b3c2b4b129b149eb798317c882ce4bb-us8
+
+// git add . to add the changes
+// git commit to save the changes
+// git push heroku master update the website
