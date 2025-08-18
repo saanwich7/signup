@@ -59,6 +59,10 @@ app.post("/failure",function(req,res){
     res.redirect("/")
 })
 
+app.post("/success",function(req,res){
+    res.redirect("/")
+})
+
 app.listen(process.env.PORT|| 3000);//takes random port from hiroku
 
 //c888e28a64
