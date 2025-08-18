@@ -41,7 +41,7 @@ app.post("/", function (req, res) {
 
     const request = https.request(url, options, function (resp) {
         if (resp.statusCode === 200 || resp.statusCode === 201) {
-            res.send("success");
+            res.sendFile(__dirname+"/success.html");
         } else {
             res.sendFile(__dirname+"/failure.html");
         }
